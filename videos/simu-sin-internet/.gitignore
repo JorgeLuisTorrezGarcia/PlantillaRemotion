@@ -1,0 +1,4 @@
+node_modules/
+.remotion/
+public/avatar/*.png
+dist/

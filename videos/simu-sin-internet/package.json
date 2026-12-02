@@ -1,0 +1,24 @@
+{
+  "name": "simu-sin-internet",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.tsx",
+    "render": "remotion render src/index.tsx SimuOffline render/Simu-sin-internet.mp4",
+    "avatar": "node scripts/avatar.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "playwright-core": "1.65.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}
